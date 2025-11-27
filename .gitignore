@@ -1,0 +1,101 @@
+# =====================================
+# Python
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Distribution / Packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / Coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.junit.xml
+
+# Django Stuff
+*.log
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+static/
+.env
+.env.*
+*.pot
+*.pyc
+
+# Scrapy Stuff
+.scrapy
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# Pyre
+.pyre/
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Backup Files
+*.bak
+*.old
+*.orig
+
+# Logs
+logs/
+*.log
+
+# Environment Files
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Docker
+docker-compose.override.yml
